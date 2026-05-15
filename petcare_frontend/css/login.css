@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../imagens/luninha2.jpg");
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card de login */
+.login-card {
+    background: rgb(255, 209, 209);
+    border: 2px solid rgb(175, 120, 120);
+    border-radius: 20px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Título */
+.login-card h2 {
+    text-align: center;
+    color: rgb(255, 162, 162);
+    margin-bottom: 10px;
+}
+
+/* Grupo de inputs */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: brown;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botão */
+button {
+    padding: 10px;
+    border: none;
+    background: rgb(255, 162, 162);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: rgb(206, 128, 128);
+}
+
+/* Mensagem de erro */
+.error {
+    display: none;
+    color: red;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Rodapé do card */
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: brown;
+    margin-top: 10px;
+}

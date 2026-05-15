@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/gerenciador-petcare.css'>
+    <script src='js/gerenciador-petcare.js'></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>PetCare+</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="topo">
+                <h1>Gerenciador de Bichinhos</h1>
+                <button onclick="abrirModalAdicionar()">Adicionar Cadastro</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Pet</th>
+                        <th>Idade do Pet</th>
+                        <th>Tipo</th>
+                        <th>Responsável</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelaCadastros"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="modal" id="modalAdicionar">
+        <div class="modal-content">
+
+            <h2>Adicionar Cadastro</h2>
+
+            <label>Pet</label>
+            <input id="petAdd">
+
+            <label>Idade do Pet</label>
+            <input id="idadeAdd">
+
+            <label>Tipo</label>
+            <input id="tipoAdd">
+
+            <label>Responsável</label>
+            <input id="responsavelAdd">
+
+            <label>Telefone</label>
+            <input id="telefoneAdd">
+
+            <div class="modal-buttons">
+                <button onclick="fecharModal('modalAdicionar')">Cancelar</button>
+                <button onclick="adicionarCadastro()">Salvar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal" id="modalEditar">
+        <div class="modal-content">
+
+            <h2>Editar Cadastro</h2>
+
+            <input id="idEdit" hidden>
+
+            <label>Pet</label>
+            <input id="petEdit">
+
+            <label>Idade do Pet</label>
+            <input id="idadeEdit">
+
+            <label>Tipo</label>
+            <input id="tipoEdit">
+
+            <label>Responsável</label>
+            <input id="responsavelEdit">
+
+            <label>Telefone</label>
+            <input id="telefoneEdit">
+
+            <div class="modal-buttons">
+                <button onclick="fecharModal('modalEditar')">Cancelar</button>
+                <button onclick="editarCadastro()">Atualizar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Contato: (42) 4242-4242</p>
+    </footer>
+</body>
+
+</html>

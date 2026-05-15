@@ -1,0 +1,138 @@
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../imagens/luninha2.jpg");
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 60px;
+    margin: 10%;
+    margin-right: 30%;
+    margin-left: 30%;
+    padding-block: 20px;
+    max-width: 900px;
+    margin-top: 10%;
+}
+
+.card {
+    border-color: rgb(175, 120, 120);
+    border-style: solid;
+    background: rgb(255, 209, 209);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: rgb(255, 162, 162);
+}
+
+button {
+    padding: 8px 15px;
+    border-color: brown;
+    background: rgb(255, 162, 162);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(206, 128, 128);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid brown;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: rgb(255, 162, 162);
+    color: white;
+}
+
+header {
+    display: flex;
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: rgb(175, 120, 120);
+}
+
+header h1 {
+    font-family: Brush Script MT, Brush Script Std, cursive;
+    margin: 20px;
+    color: rgb(255, 162, 162);
+}
+
+footer {
+    display: flex;
+    width: 100%;
+    position: fixed;
+    bottom: 0%;
+    right: 0%;
+    left: 0%;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: rgb(175, 120, 120);
+    color: white;
+    font-weight: bold;
+}

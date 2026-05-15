@@ -1,0 +1,38 @@
+GET http://localhost:3000/cadastros
+Accept: application/json
+
+###
+
+GET http://localhost:3000/cadastros/1
+Accept: application/json
+
+###
+
+POST http://localhost:3000/cadastros
+Content-Type: application/json
+
+{
+  "nome_pet": "Luninha",
+  "idade_pet": "3",
+  "nome_responsável": "Adessa Andrade Dias Corrêa",
+  "telefone_responsável": "(32) 91234-5678",
+  "tipo": "Porquinho da Índia"
+}
+
+### 
+
+PUT http://localhost:3000/cadastros/1
+Content-Type: application/json
+
+{
+  "nome_pet": "Luninha",
+  "idade_pet": "3",
+  "nome_responsável": "Andressa Andrade Dias Corrêa",
+  "telefone_responsável": "(32) 91234-5678",
+  "tipo": "Porquinho da Índia"
+}
+
+###
+
+DELETE http://localhost:3000/cadastros/1
+Content-Type: application/json
